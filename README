@@ -1,0 +1,53 @@
+MetroPeak Real Estate ETL Pipeline
+
+![alt text](ETL-Pipeline.png)
+
+
+### Project Overview
+
+This project implements an Extract, Transform, Load pipeline designed for MetroPeak Real Estate Group, a leading real estate company based in Chicago.
+The goal was to centralize fragmented property data, automate data processing, and enable real-time analytics through a PostgreSQL database and visualization tools.
+
+By leveraging Python, PostgreSQL, and Power BI with Streamlit dashboard tio generate business insights this project demonstrates how to modernize real estate data infrastructure for scalability, accuracy, and insight generation.
+
+
+
+MetroPeak, established in 2005, provides residential property sales, rentals, and consulting services across the Midwest. Despite its success, the company faced challenges with:
+
+- Fragmented data sources
+
+- Manual data cleaning
+
+- Inconsistent and outdated property information
+
+- Limited scalability as data volumes grew
+
+
+### Project Objectives
+
+To address these, this ETL solution was developed to automate and centralize data operations.
+
+Step 1: Centralize property data into a unified PostgreSQL database
+
+Step 2: Automate data cleaning and transformation using Python
+
+Step 3: Ensure data accuracy and consistency across all records
+
+Step 4: Support analytics and visualization via Power BI and Streamlit
+
+Step 5: Enable scalability to handle increasing data volume
+
+
+## Technologies Used
+- Python = Pandas, SQLAlchemy, dotenv
+- PostgreSQL = Data Storage
+- Streamlit = Interactive dashboard
+- Plotly = Data visualization
+- Power BI = Business reporting, Querying
+- Git & GitHub = Version control
+
+
+### Project Demo
+Watch the Streamlit Dashboard Demo below:
+
+[Watch the demo] <video controls src="Assets/metropeak_dashboard_demo.mp4" title="Comprehensive Real Estate Data Analytics"></video>

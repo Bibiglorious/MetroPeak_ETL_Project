@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+clean_metropeak_real_estate.csv
+clean_data.csv
+metropeak_data/
+Assets/*.mp4
